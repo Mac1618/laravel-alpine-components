@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpine Components</title>
+    
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @livewireStyles
+</head>
+<body class="min-h-screen bg-gray-100 text-gray-900">
+    <div class="mx-auto max-w-4xl px-4 py-8">
+        {{ $slot }}
+    </div>
+    @livewireScript
+</body>
+</html>
